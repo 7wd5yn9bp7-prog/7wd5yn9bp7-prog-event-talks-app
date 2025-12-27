@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Conference 2025</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f4f4f4;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 1rem;
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      color: #333;
+    }
+    #search {
+      width: 100%;
+      padding: 0.75rem;
+      margin-bottom: 2rem;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: 1rem;
+    }
+    .talk {
+      display: flex;
+      margin-bottom: 1.5rem;
+      padding: 1.5rem;
+      border-radius: 8px;
+      background-color: #fff;
+      border: 1px solid #eee;
+      transition: all 0.3s ease;
+    }
+    .talk:not(.break) {
+        cursor: pointer;
+    }
+
+    .talk:not(.break):hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+    .talk.break {
+      background-color: #f9f9f9;
+      justify-content: center;
+    }
+    .time {
+      flex: 0 0 120px;
+      font-weight: bold;
+      color: #666;
+    }
+    .details {
+      flex: 1;
+    }
+    h3 {
+      margin-top: 0;
+      color: #007aff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Tech Conference 2025</h1>
+      <p>A one-day event filled with amazing technical talks.</p>
+    </header>
+    <input type="text" id="search" placeholder="Search by category (e.g., JavaScript, CSS)...">
+    <div id="schedule">
+      
+      <div class="talk" data-categories="javascript,web development,future">
+        <div class="time">10:00 - 11:00</div>
+        <div class="details">
+          <h3>The Future of JavaScript</h3>
+          <p><strong>Speakers:</strong> Jane Doe</p>
+          <p><strong>Category:</strong> JavaScript, Web Development, Future</p>
+          <p>A deep dive into the upcoming features of JavaScript and how they will shape the future of web development.</p>
+        </div>
+      </div>
+    
+        <div class="talk break">
+          <div class="time">11:00 - 11:10</div>
+          <div class="details">
+            <h3>Break</h3>
+          </div>
+        </div>
+      
+      <div class="talk" data-categories="css,web design">
+        <div class="time">11:10 - 12:10</div>
+        <div class="details">
+          <h3>CSS Grid and Flexbox: A Love Story</h3>
+          <p><strong>Speakers:</strong> John Smith</p>
+          <p><strong>Category:</strong> CSS, Web Design</p>
+          <p>Learn how to create complex and responsive layouts with ease using CSS Grid and Flexbox.</p>
+        </div>
+      </div>
+    
+        <div class="talk break">
+          <div class="time">12:10 - 12:20</div>
+          <div class="details">
+            <h3>Break</h3>
+          </div>
+        </div>
+      
+      <div class="talk" data-categories="node.js,api,backend">
+        <div class="time">12:20 - 13:20</div>
+        <div class="details">
+          <h3>Building Scalable APIs with Node.js</h3>
+          <p><strong>Speakers:</strong> Emily White, Mike Green</p>
+          <p><strong>Category:</strong> Node.js, API, Backend</p>
+          <p>An in-depth look at best practices for building scalable and maintainable APIs with Node.js.</p>
+        </div>
+      </div>
+    
+        <div class="talk break">
+          <div class="time">13:20 - 14:20</div>
+          <div class="details">
+            <h3>Lunch Break</h3>
+          </div>
+        </div>
+      
+      <div class="talk" data-categories="state management,react,vue">
+        <div class="time">14:20 - 15:20</div>
+        <div class="details">
+          <h3>State Management in Modern Web Apps</h3>
+          <p><strong>Speakers:</strong> Chris Brown</p>
+          <p><strong>Category:</strong> State Management, React, Vue</p>
+          <p>A comparative analysis of different state management libraries like Redux, Vuex, and Zustand.</p>
+        </div>
+      </div>
+    
+        <div class="talk break">
+          <div class="time">15:20 - 15:30</div>
+          <div class="details">
+            <h3>Break</h3>
+          </div>
+        </div>
+      
+      <div class="talk" data-categories="webassembly,performance">
+        <div class="time">15:30 - 16:30</div>
+        <div class="details">
+          <h3>The Rise of WebAssembly</h3>
+          <p><strong>Speakers:</strong> Sarah Jones</p>
+          <p><strong>Category:</strong> WebAssembly, Performance</p>
+          <p>Discover how WebAssembly is changing the landscape of web development by enabling near-native performance in the browser.</p>
+        </div>
+      </div>
+    
+        <div class="talk break">
+          <div class="time">16:30 - 16:40</div>
+          <div class="details">
+            <h3>Break</h3>
+          </div>
+        </div>
+      
+      <div class="talk" data-categories="security,web development">
+        <div class="time">16:40 - 17:40</div>
+        <div class="details">
+          <h3>Securing Your Web Applications</h3>
+          <p><strong>Speakers:</strong> David Wilson, Olivia Garcia</p>
+          <p><strong>Category:</strong> Security, Web Development</p>
+          <p>Learn about common security vulnerabilities in web applications and how to prevent them.</p>
+        </div>
+      </div>
+    
+    </div>
+  </div>
+  <script>
+    const searchInput = document.getElementById('search');
+    const talks = document.querySelectorAll('.talk:not(.break)');
+
+    searchInput.addEventListener('input', function() {
+      const searchTerm = this.value.toLowerCase().trim();
+
+      talks.forEach(talk => {
+        const categories = talk.dataset.categories.split(',');
+        const isVisible = categories.some(category => category.includes(searchTerm));
+        
+        if (isVisible) {
+          talk.style.display = 'flex';
+        } else {
+          talk.style.display = 'none';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

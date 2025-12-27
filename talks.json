@@ -1,0 +1,44 @@
+[
+  {
+    "title": "The Future of JavaScript",
+    "speakers": ["Jane Doe"],
+    "categories": ["JavaScript", "Web Development", "Future"],
+    "duration": 60,
+    "description": "A deep dive into the upcoming features of JavaScript and how they will shape the future of web development."
+  },
+  {
+    "title": "CSS Grid and Flexbox: A Love Story",
+    "speakers": ["John Smith"],
+    "categories": ["CSS", "Web Design"],
+    "duration": 60,
+    "description": "Learn how to create complex and responsive layouts with ease using CSS Grid and Flexbox."
+  },
+  {
+    "title": "Building Scalable APIs with Node.js",
+    "speakers": ["Emily White", "Mike Green"],
+    "categories": ["Node.js", "API", "Backend"],
+    "duration": 60,
+    "description": "An in-depth look at best practices for building scalable and maintainable APIs with Node.js."
+  },
+  {
+    "title": "State Management in Modern Web Apps",
+    "speakers": ["Chris Brown"],
+    "categories": ["State Management", "React", "Vue"],
+    "duration": 60,
+    "description": "A comparative analysis of different state management libraries like Redux, Vuex, and Zustand."
+  },
+  {
+    "title": "The Rise of WebAssembly",
+    "speakers": ["Sarah Jones"],
+    "categories": ["WebAssembly", "Performance"],
+    "duration": 60,
+    "description": "Discover how WebAssembly is changing the landscape of web development by enabling near-native performance in the browser."
+  },
+  {
+    "title": "Securing Your Web Applications",
+    "speakers": ["David Wilson", "Olivia Garcia"],
+    "categories": ["Security", "Web Development"],
+    "duration": 60,
+    "description": "Learn about common security vulnerabilities in web applications and how to prevent them."
+  }
+]
